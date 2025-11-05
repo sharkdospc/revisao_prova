@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revisão para a prova</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header e Navegação -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Prova🙄</div>
+                <ul class="nav-links">
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#simulator">Simulador</a></li>
+                    <li><a href="#tips">Dicas</a></li>
+                    <li><a href="#infographics">Infográficos</a></li>
+                    <li><a href="#glossary">Glossário</a></li>
+                    <li><a href="#platforms">Plataformas</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Economia Doméstica e Finanças Pessoais</h1>
+            <p>Um guia interdisciplinar para ajudar a organizar as finanças, entender conceitos econômicos e adotar práticas de consumo consciente.</p>
+            <a href="#simulator" class="btn">Comece com o Simulador</a>
+        </div>
+    </section>
+
+    <!-- Simulador de Orçamento -->
+    <section id="simulator">
+        <div class="container">
+            <h2 class="section-title">Simulador de Orçamento Mensal</h2>
+            <div class="simulator">
+                <form id="budget-form">
+                    <div class="form-group">
+                        <label for="income">Renda Mensal (R$)</label>
+                        <input type="number" id="income" placeholder="Ex: 3000" required>
+                    </div>
+                    
+                    <h3>Despesas Fixas</h3>
+                    <div class="form-group">
+                        <label for="housing">Moradia (Aluguel/Financiamento)</label>
+                        <input type="number" id="housing" placeholder="Ex: 1000">
+                    </div>
+                    <div class="form-group">
+                        <label for="utilities">Contas (Água, Luz, Gás)</label>
+                        <input type="number" id="utilities" placeholder="Ex: 300">
+                    </div>
+                    <div class="form-group">
+                        <label for="transport">Transporte</label>
+                        <input type="number" id="transport" placeholder="Ex: 400">
+                    </div>
+                    <div class="form-group">
+                        <label for="food">Alimentação</label>
+                        <input type="number" id="food" placeholder="Ex: 600">
+                    </div>
+                    
+                    <h3>Despesas Variáveis</h3>
+                    <div class="form-group">
+                        <label for="entertainment">Lazer e Entretenimento</label>
+                        <input type="number" id="entertainment" placeholder="Ex: 200">
+                    </div>
+                    <div class="form-group">
+                        <label for="health">Saúde</label>
+                        <input type="number" id="health" placeholder="Ex: 150">
+                    </div>
+                    <div class="form-group">
+                        <label for="education">Educação</label>
+                        <input type="number" id="education" placeholder="Ex: 100">
+                    </div>
+                    <div class="form-group">
+                        <label for="other">Outras Despesas</label>
+                        <input type="number" id="other" placeholder="Ex: 100">
+                    </div>
+                    
+                    <button type="button" class="btn-calculate" id="calculate-btn">Calcular Orçamento</button>
+                </form>
+                
+                <div class="result" id="result">
+                    <h3>Resumo do seu Orçamento</h3>
+                    <div class="budget-summary">
+                        <div class="summary-item positive">
+                            <h4>Renda Total</h4>
+                            <p id="total-income">R$ 0,00</p>
+                        </div>
+                        <div class="summary-item negative">
+                            <h4>Despesas Totais</h4>
+                            <p id="total-expenses">R$ 0,00</p>
+                        </div>
+                        <div class="summary-item neutral">
+                            <h4>Saldo Restante</h4>
+                            <p id="remaining-balance">R$ 0,00</p>
+                        </div>
+                    </div>
+                    <div id="budget-message"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dicas de Consumo Consciente -->
+    <section id="tips">
+        <div class="container">
+            <h2 class="section-title">Dicas de Consumo Consciente</h2>
+            <div class="tips-container">
+                <div class="tip-card">
+                    <div class="tip-icon">💰</div>
+                    <div class="tip-content">
+                        <h3>Planejamento Financeiro</h3>
+                        <p>Estabeleça metas financeiras claras e crie um orçamento mensal para controlar seus gastos e priorizar o que é realmente importante.</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🛒</div>
+                    <div class="tip-content">
+                        <h3>Compras Inteligentes</h3>
+                        <p>Faça uma lista antes de ir ao mercado e evite compras por impulso. Compare preços e priorize produtos duráveis.</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">💡</div>
+                    <div class="tip-content">
+                        <h3>Economia de Energia</h3>
+                        <p>Substitua lâmpadas incandescentes por LED, desligue aparelhos da tomada quando não estiver usando e aproveite a luz natural.</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🚰</div>
+                    <div class="tip-content">
+                        <h3>Uso Racional da Água</h3>
+                        <p>Tome banhos mais curtos, feche a torneira ao escovar os dentes e conserte vazamentos rapidamente.</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🚲</div>
+                    <div class="tip-content">
+                        <h3>Mobilidade Sustentável</h3>
+                        <p>Priorize o transporte público, caronas solidárias ou meios não poluentes como bicicleta e caminhada para trajetos curtos.</p>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">📱</div>
+                    <div class="tip-content">
+                        <h3>Tecnologia Consciente</h3>
+                        <p>Estenda a vida útil de seus dispositivos eletrônicos, conserte em vez de substituir e descarte corretamente.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Infográficos com Dados Econômicos -->
+    <section id="infographics" class="infographics">
+        <div class="container">
+            <h2 class="section-title">Infográficos com Dados Econômicos</h2>
+            <div class="charts-container">
+                <div class="chart">
+                    <h3>Distribuição de Gastos Familiares no Brasil</h3>
+                    <div class="chart-label">
+                        <span>Moradia</span>
+                        <span>36%</span>
+                    </div>
+                    <div class="chart-bar">
+                        <div class="chart-fill" style="width: 36%; background-color: #3498db;"></div>
+                    </div>
+                    
+                    <div class="chart-label">
+                        <span>Alimentação</span>
+                        <span>20%</span>
+                    </div>
+                    <div class="chart-bar">
+                        <div class="chart-fill" style="width: 20%; background-color: #2ecc71;"></div>
+                    </div>
+                    
+                    <div class="chart-label">
+                        <span>Transporte</span>
+                        <span>15%</span>
+                    </div>
+                    <div class="chart-bar">
+                        <div class="chart-fill" style="width: 15%; background-color: #e74c3c;"></div>
+                    </div>
+                    
+                    <div class="chart-label">
+                        <span>Saúde</span>
+                        <span>10%</span>
+                    </div>
+                    <div class="chart-bar">
+                        <div class="chart-fill" style="width: 10%; background-color: #f39c12;"></div>
+                    </div>
+                    
+                    <div class="chart-label">
+                        <span>Educação</span>
+                        <span>8%</span>
+                    </div>
+                    <div class="chart-bar">
+                        <div class="chart-fill" style="width: 8%; background-color: #9b59b6;"></div>
+                    </div>
+                    
+                    <div class="chart-label">
+                        <span>Lazer</span>
+                        <span>6%</span>
+                    </div>
+                    <div class="chart-bar">
+                        <div class="chart-fill" style="width: 6%; background-color: #1abc9c;"></div>
+                    </div>
+                    
+                    <div class="chart-label">
+                        <span>Outros</span>
+                        <span>5%</span>
+                    </div>
+                    <div class="chart-bar">
+                        <div class="chart-fill" style="width: 5%; background-color: #34495e;"></div>
+                    </div>
+                </div>
+                
+                <div class="chart">
+                    <h3>Níveis de Endividamento por Região</h3>
+                    <div class="chart-label">
+                        <span>Sudeste</span>
+                        <span>78%</span>
+                    </div>
+                    <div class="chart-bar">
+                        <div class="chart-fill" style="width: 78%; background-color: #3498db;"></div>
+                    </div>
+                    
+                    <div class="chart-label">
+                        <span>Sul</span>
+                        <span>72%</span>
+                    </div>
+                    <div class="chart-bar">
+                        <div class="chart-fill" style="width: 72%; background-color: #2ecc71;"></div>
+                    </div>
+                    
+                    <div class="chart-label">
+                        <span>Centro-Oeste</span>
+                        <span>68%</span>
+                    </div>
+                    <div class="chart-bar">
+                        <div class="chart-fill" style="width: 68%; background-color: #e74c3c;"></div>
+                    </div>
+                    
+                    <div class="chart-label">
+                        <span>Nordeste</span>
+                        <span>65%</span>
+                    </div>
+                    <div class="chart-bar">
+                        <div class="chart-fill" style="width: 65%; background-color: #f39c12;"></div>
+                    </div>
+                    
+                    <div class="chart-label">
+                        <span>Norte</span>
+                        <span>61%</span>
+                    </div>
+                    <div class="chart-bar">
+                        <div class="chart-fill" style="width: 61%; background-color: #9b59b6;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Glossário de Termos Financeiros -->
+    <section id="glossary">
+        <div class="container">
+            <h2 class="section-title">Glossário de Termos Financeiros</h2>
+            <div class="glossary-container">
+                <div class="term">
+                    <h3>Orçamento</h3>
+                    <p>Planejamento financeiro que estima receitas e despesas por um determinado período, geralmente mensal ou anual.</p>
+                </div>
+                <div class="term">
+                    <h3>Renda</h3>
+                    <p>Total de dinheiro recebido por uma pessoa ou família, proveniente de salários, aluguéis, investimentos, etc.</p>
+                </div>
+                <div class="term">
+                    <h3>Despesa Fixa</h3>
+                    <p>Gastos que se repetem mensalmente com valores previsíveis, como aluguel, financiamentos e contas básicas.</p>
+                </div>
+                <div class="term">
+                    <h3>Despesa Variável</h3>
+                    <p>Gastos que podem variar de valor a cada mês, como alimentação, lazer e vestuário.</p>
+                </div>
+                <div class="term">
+                    <h3>Poupança</h3>
+                    <p>Parte da renda que não é gasta e é reservada para uso futuro, geralmente aplicada em investimentos de baixo risco.</p>
+                </div>
+                <div class="term">
+                    <h3>Investimento</h3>
+                    <p>Aplicação de recursos financeiros com o objetivo de obter retorno ou lucro no futuro.</p>
+                </div>
+                <div class="term">
+                    <h3>Juros</h3>
+                    <p>Remuneração cobrada pelo empréstimo de dinheiro ou rendimento obtido por uma aplicação financeira.</p>
+                </div>
+                <div class="term">
+                    <h3>Inflação</h3>
+                    <p>Aumento generalizado e contínuo dos preços de bens e serviços na economia, reduzindo o poder de compra da moeda.</p>
+                </div>
+                <div class="term">
+                    <h3>Endividamento</h3>
+                    <p>Situação em que uma pessoa ou família possui dívidas a pagar, comprometendo parte da renda futura.</p>
+                </div>
+                <div class="term">
+                    <h3>Consumo Consciente</h3>
+                    <p>Prática de consumir de forma responsável, considerando os impactos ambientais, sociais e econômicos das escolhas de consumo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparação de Plataformas de Hospedagem -->
+    <section id="platforms" class="platforms-comparison">
+        <div class="container">
+            <h2 class="section-title">Comparação de Plataformas de Hospedagem</h2>
+            <table class="platforms-table">
+                <thead>
+                    <tr>
+                        <th>Característica</th>
+                        <th>Vercel</th>
+                        <th>Netlify</th>
+                        <th>Render</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Facilidade de publicação</td>
+                        <td><span class="rating">★★★★★</span> Muito fácil</td>
+                        <td><span class="rating">★★★★★</span> Muito fácil</td>
+                        <td><span class="rating">★★★★☆</span> Fácil</td>
+                    </tr>
+                    <tr>
+                        <td>Integração com GitHub</td>
+                        <td><span class="rating">★★★★★</span> Excelente</td>
+                        <td><span class="rating">★★★★★</span> Excelente</td>
+                        <td><span class="rating">★★★★☆</span> Boa</td>
+                    </tr>
+                    <tr>
+                        <td>Plano gratuito</td>
+                        <td><span class="rating">★★★★☆</span> Generoso</td>
+                        <td><span class="rating">★★★★★</span> Muito generoso</td>
+                        <td><span class="rating">★★★★☆</span> Generoso</td>
+                    </tr>
+                    <tr>
+                        <td>Deploy contínuo</td>
+                        <td><span class="rating">★★★★★</span> Automático</td>
+                        <td><span class="rating">★★★★★</span> Automático</td>
+                        <td><span class="rating">★★★★☆</span> Automático</td>
+                    </tr>
+                    <tr>
+                        <td>Customização de domínio</td>
+                        <td><span class="rating">★★★★★</span> Disponível</td>
+                        <td><span class="rating">★★★★★</span> Disponível</td>
+                        <td><span class="rating">★★★★☆</span> Disponível</td>
+                    </tr>
+                    <tr>
+                        <td>SSL/TLS</td>
+                        <td><span class="rating">★★★★★</span> Gratuito</td>
+                        <td><span class="rating">★★★★★</span> Gratuito</td>
+                        <td><span class="rating">★★★★★</span> Gratuito</td>
+                    </tr>
+                    <tr>
+                        <td>Suporte a formulários</td>
+                        <td><span class="rating">★★★☆☆</span> Limitado</td>
+                        <td><span class="rating">★★★★★</span> Excelente</td>
+                        <td><span class="rating">★★★☆☆</span> Limitado</td>
+                    </tr>
+                    <tr>
+                        <td>Funções serverless</td>
+                        <td><span class="rating">★★★★★</span> Excelente</td>
+                        <td><span class="rating">★★★★☆</span> Boa</td>
+                        <td><span class="rating">★★★★☆</span> Boa</td>
+                    </tr>
+                    <tr>
+                        <td>CDN</td>
+                        <td><span class="rating">★★★★★</span> Global</td>
+                        <td><span class="rating">★★★★★</span> Global</td>
+                        <td><span class="rating">★★★★☆</span> Boa</td>
+                    </tr>
+                    <tr>
+                        <td>Usabilidade</td>
+                        <td><span class="rating">★★★★★</span> Excelente</td>
+                        <td><span class="rating">★★★★★</span> Excelente</td>
+                        <td><span class="rating">★★★★☆</span> Boa</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div style="margin-top: 2rem;">
+                <h3>Tutoriais de Hospedagem</h3>
+                <p><strong>Vercel:</strong> Conecte seu repositório GitHub, configure o projeto e faça deploy com um clique. Ideal para projetos Next.js.</p>
+                <p><strong>Netlify:</strong> Arraste e solte sua pasta de build ou conecte com GitHub para deploy contínuo. Excelente para formulários.</p>
+                <p><strong>Render:</strong> Conecte seu repositório e configure o build. Oferece mais flexibilidade para diferentes tipos de aplicações.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sobre o Projeto</h3>
+                    <p>Site desenvolvido para a unidade curricular Publicar Aplicações Web, integrando conhecimentos de Matemática, Geografia, Sociologia e Português.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Links Úteis</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#simulator">Simulador</a></li>
+                        <li><a href="#tips">Dicas</a></li>
+                        <li><a href="#infographics">Infográficos</a></li>
+                        <li><a href="#glossary">Glossário</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Plataformas de Hospedagem</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://vercel.com" target="_blank">Vercel</a></li>
+                        <li><a href="https://netlify.com" target="_blank">Netlify</a></li>
+                        <li><a href="https://render.com" target="_blank">Render</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 AFFS, prova do caixetovisk. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simulador de Orçamento
+        document.getElementById('calculate-btn').addEventListener('click', function() {
+            // Obter valores dos inputs
+            const income = parseFloat(document.getElementById('income').value) || 0;
+            const housing = parseFloat(document.getElementById('housing').value) || 0;
+            const utilities = parseFloat(document.getElementById('utilities').value) || 0;
+            const transport = parseFloat(document.getElementById('transport').value) || 0;
+            const food = parseFloat(document.getElementById('food').value) || 0;
+            const entertainment = parseFloat(document.getElementById('entertainment').value) || 0;
+            const health = parseFloat(document.getElementById('health').value) || 0;
+            const education = parseFloat(document.getElementById('education').value) || 0;
+            const other = parseFloat(document.getElementById('other').value) || 0;
+            
+            // Calcular totais
+            const totalExpenses = housing + utilities + transport + food + entertainment + health + education + other;
+            const remainingBalance = income - totalExpenses;
+            
+            // Atualizar a interface
+            document.getElementById('total-income').textContent = 'R$ ' + income.toFixed(2);
+            document.getElementById('total-expenses').textContent = 'R$ ' + totalExpenses.toFixed(2);
+            document.getElementById('remaining-balance').textContent = 'R$ ' + remainingBalance.toFixed(2);
+            
+            // Mensagem personalizada
+            const messageElement = document.getElementById('budget-message');
+            let message = '';
+            
+            if (remainingBalance > 0) {
+                message = '<p style="color: var(--accent);">Parabéns! Você está com um saldo positivo. Considere investir ou poupar esse valor.</p>';
+            } else if (remainingBalance === 0) {
+                message = '<p style="color: var(--warning);">Seu orçamento está equilibrado, mas não há margem para imprevistos. Tente reduzir algumas despesas.</p>';
+            } else {
+                message = '<p style="color: var(--danger);">Atenção! Suas despesas estão maiores que sua renda. É necessário rever seus gastos.</p>';
+            }
+            
+            messageElement.innerHTML = message;
+            
+            // Mostrar resultado
+            document.getElementById('result').style.display = 'block';
+        });
+
+        // Navegação suave
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
